@@ -1,0 +1,2 @@
+# lmp
+Lampa plugins
